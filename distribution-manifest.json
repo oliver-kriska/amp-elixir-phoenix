@@ -315,7 +315,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/references/differential-cve.md": {
-      "sha256": "3f9667e7c6278ab59ea4100db226873474e20e1520cd3a7835bb234ac5d29860",
+      "sha256": "c7ea0837726ca33f814bb935d8cf9b9b8782817987c31c7802fabbe4dc4d217b",
       "executable": false
     },
     "skills/phx-deps-audit/references/differential.md": {
@@ -327,7 +327,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/references/external-tools.md": {
-      "sha256": "44c9c2779ee7dac4c4ba8f1f07e37e63a3866c0b75b327e2d2f593897086f04d",
+      "sha256": "aa6142fc2dfd446afc6e54c0df33161d3e33831d3a6cea40b514a707f28532a4",
       "executable": false
     },
     "skills/phx-deps-audit/references/heuristics.md": {
@@ -351,7 +351,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/references/output-renderer.md": {
-      "sha256": "5013f69b6428d136c319a65eabdca823ef9b16ed6e04ec7d0e20d68d661fbce5",
+      "sha256": "115fcc7236aeba39b1ede48b3381e96de9cca4f564f2cb0a49edb86e940d0573",
       "executable": false
     },
     "skills/phx-deps-audit/references/rules-impl.md": {
@@ -387,7 +387,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/scripts/diff_cves.py": {
-      "sha256": "7753578090668dc377953a0915526840df5caee661a96f6025288d23b19e94aa",
+      "sha256": "c13a8ef0eb2fb4d502885c0357e308b143ef88363e2720ebdf3ab5964c76a42c",
       "executable": true
     },
     "skills/phx-deps-audit/scripts/diff_findings.py": {
