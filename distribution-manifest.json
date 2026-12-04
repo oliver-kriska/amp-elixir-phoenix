@@ -7,7 +7,7 @@
       "executable": false
     },
     "plugins/phx-watch-pr.ts": {
-      "sha256": "570efa1da37df734b7e92accfda1f286021afe8bf80caa7346f6e846b0938a47",
+      "sha256": "ae4fea20d7cee09ea91465ed323d486f76e8e7d864a18a7341d42f01324778cd",
       "executable": false
     },
     "skills/ash-framework/SKILL.md": {
@@ -291,7 +291,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/priv/semgrep/elixir-supply-chain.yaml": {
-      "sha256": "91da28a0306a22d930bfbf2079926ec56774ae78cf8347765ec024acd8fae71a",
+      "sha256": "18525f9f7f2733826155290364f147b1ed3e00f1f2410995d7508cafe20df765",
       "executable": false
     },
     "skills/phx-deps-audit/priv/yara/hex-malware.yar": {
@@ -395,7 +395,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/scripts/fetch_tarball.sh": {
-      "sha256": "735626c0e3990e9c8f98724f434f787b2da230d37939bb177944a35a20bb81a6",
+      "sha256": "6afb53ab3835a2361f1c5a69677c16b2fc59ef5587d3edb0478cc6007f201961",
       "executable": false
     },
     "skills/phx-deps-audit/scripts/findings_to_sarif.py": {
