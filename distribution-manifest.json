@@ -7,7 +7,7 @@
       "executable": false
     },
     "plugins/phx-watch-pr.ts": {
-      "sha256": "ae4fea20d7cee09ea91465ed323d486f76e8e7d864a18a7341d42f01324778cd",
+      "sha256": "b24755b5a112d0cc69a79aece6824567ea16885cbf5132bda255286eac58f66d",
       "executable": false
     },
     "skills/ash-framework/SKILL.md": {
@@ -291,7 +291,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/priv/semgrep/elixir-supply-chain.yaml": {
-      "sha256": "18525f9f7f2733826155290364f147b1ed3e00f1f2410995d7508cafe20df765",
+      "sha256": "82ba66284fb122b7f88a13471f1a7f21bbf8eada05eeba4f6bc715f22b7b47d2",
       "executable": false
     },
     "skills/phx-deps-audit/priv/yara/hex-malware.yar": {
@@ -355,7 +355,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/references/rules-impl.md": {
-      "sha256": "93f36f109113490d25506351a9d61a8d5461a073b75fcc9ea2f195d3c1bd4930",
+      "sha256": "963ce9a9bf214f55d6eaa3ca24be8672b1e0e42ede98fb131406af54cd4ab755",
       "executable": false
     },
     "skills/phx-deps-audit/references/sarif.md": {
@@ -363,7 +363,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/references/semgrep.md": {
-      "sha256": "6c0952068e375938365e9c4eaa1bd2bd368d16e4f6c2db23bc97164e6c78b80f",
+      "sha256": "66fd238416329c7d6c079d288eb7855d87a5daa8341b9e42c5dcb78f4d5342df",
       "executable": false
     },
     "skills/phx-deps-audit/references/skill-checklist.md": {
@@ -707,7 +707,7 @@
       "executable": false
     },
     "skills/phx-watch-pr/references/watcher-mechanics.md": {
-      "sha256": "352ffa8f9f2b957457b811139ae12bb88a9e313616fe3e97f417a8ef85b0036a",
+      "sha256": "c2182a5e0fd85641967515bbb8182593d5b6afa3a66c719a13305ced9a058ae6",
       "executable": false
     },
     "skills/phx-work/SKILL.md": {
