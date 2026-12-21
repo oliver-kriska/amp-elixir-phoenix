@@ -287,7 +287,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/SKILL.md": {
-      "sha256": "b2d99e4c67c3462401b1b51a2c40840457f95b9ba2c0676523be8cddcc5d43b4",
+      "sha256": "743f2e8adf2ecc13d005aa58c4d29ec294f9425d90fe58159df3160efe543455",
       "executable": false
     },
     "skills/phx-deps-audit/priv/semgrep/elixir-supply-chain.yaml": {
@@ -355,7 +355,7 @@
       "executable": false
     },
     "skills/phx-deps-audit/references/rules-impl.md": {
-      "sha256": "963ce9a9bf214f55d6eaa3ca24be8672b1e0e42ede98fb131406af54cd4ab755",
+      "sha256": "976bab7ff9aaeaa09766d3c1df3d48ca72ef1dadff6bb5ecb4b39885fe088889",
       "executable": false
     },
     "skills/phx-deps-audit/references/sarif.md": {
@@ -423,7 +423,7 @@
       "executable": false
     },
     "skills/phx-deps-vet/SKILL.md": {
-      "sha256": "f9358c2581d2682316f9fed9aec2a31f2ed6993b46d06abdb32363babb9e7bd9",
+      "sha256": "cc855c09a1c77948fabd70a1f8dd00873d47997356f50f4aae63280ae5399894",
       "executable": false
     },
     "skills/phx-deps-vet/priv/hex_vet_seed.exs": {
