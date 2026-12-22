@@ -539,15 +539,15 @@
       "executable": false
     },
     "skills/phx-mix-compression/SKILL.md": {
-      "sha256": "88d885c1fbbbd7090276968d2fcb34e07e971e5e2996ebdade4258ba5d588b50",
+      "sha256": "fc3a828cc72e9d34bb0e8360bdc3486db3e29ba67374a5570943eebe72cb01f1",
       "executable": false
     },
     "skills/phx-mix-compression/references/install.md": {
-      "sha256": "341f192e0c2ea3c8891b16b250d5eb39e8c7b42601c7a5da5374d2a263a8be9c",
+      "sha256": "c4ce8b8bb5e4fdb9b6142ef2e78890c584fca8960f7c5b4ed5121bccf3801ec0",
       "executable": false
     },
     "skills/phx-mix-compression/references/rtk-filters.toml": {
-      "sha256": "17e1eecbfb3dc8f413327e8a2bc8b3687628966a6bf4a3b639149b5b76e971f8",
+      "sha256": "45755f73b12005fb0254dc375aaad2c4bc546d0b25d04b7ffcbd2875a1e7699b",
       "executable": false
     },
     "skills/phx-perf/SKILL.md": {
